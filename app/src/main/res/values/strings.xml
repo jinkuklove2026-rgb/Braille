@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">점자 키보드</string>
+    <string name="ime_name">점자 모아 키보드</string>
+    <string name="ime_subtype_korean">한국어 (점자 모아치기)</string>
+    <string name="ime_subtype_english">English (Braille)</string>
+    <string name="cd_dot_button">%1$d번 점, %2$s</string>
+    <string name="state_selected">선택됨</string>
+    <string name="state_unselected">선택 안 됨</string>
+</resources>

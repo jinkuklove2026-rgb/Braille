@@ -1,0 +1,6 @@
+{
+  "name": "점자 키보드",
+  "description": "한글·영문·기호 점자 모아치기, 탭 유지 및 개별 점 해제, 좌우반전 모드를 지원하는 안드로이드 전용 시스템 키보드",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
